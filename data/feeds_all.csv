@@ -26,9 +26,11 @@
 4x4.co.il,4x4.co.il,https://www.4x4.co.il/rss/motor.xml,אופנועים / טרקטורונים,20,False,True
 4x4.co.il,4x4.co.il,https://www.4x4.co.il/rss/road.xml,כביש / ספורט,20,False,True
 4x4.co.il,4x4.co.il,https://www.4x4.co.il/rss/mountaineering.xml,טיפוס הרים,20,False,True
+954.co.il,954.co.il,https://954.co.il/?feed=rss2,954 חדשות קריית אתא,10,True,True
 96fm.co.il,96fm.co.il,https://96fm.co.il/feed/,רדיו קול רגע,2,True,True
 - 970 חדשות חיפה,970.co.il,https://970.co.il/?feed=rss2,970 חדשות חיפה,10,True,True
 Aeroflap,aeroflap.com.br,https://www.aeroflap.com.br/feed/,,0,True,False
+אולמרקטינג,allmarketing.co.il,https://www.allmarketing.co.il/feed/,אולמרקטינג,30,True,True
 جريدة القدس,alquds.com,https://alquds.com/ar/feed,خلاصة جريدة القدس,30,True,True
 Apollo Hospitals,apollohospitals.com,https://www.apollohospitals.com/rss.xml,Apollo Hospitals,10,True,True
 המזרח התיכון לאן? | הבלוג של יוני בן מנחם,arabexpert.co.il,https://arabexpert.co.il/feed/,The Middle East,10,True,True
@@ -68,6 +70,7 @@ blog.cloudflare.com,blog.cloudflare.com,https://blog.cloudflare.com/rss,Cloudfla
 חדשות באר שבע והנגב,br7news.co.il,https://br7news.co.il/rss,חדשות באר שבע והנגב - BR7,25,True,True
 BroadwayWorld,broadwayworld.com,https://www.broadwayworld.com/feed_all_bway.php,,0,True,False
 btl.gov.il,btl.gov.il,https://www.btl.gov.il:443/About/_layouts/15/RssPage.aspx?mode=1,אודות הביטוח הלאומי,7,True,True
+B'Tselem,btselem.org,https://www.btselem.org/rss,,10,True,True
 וואלה רכב,cars.walla.co.il,https://www.walla.co.il/rss/feed/news,חדשות,30,True,True
 וואלה רכב,cars.walla.co.il,https://www.walla.co.il/rss/feed/news/israel,חדשות בארץ,30,False,True
 וואלה רכב,cars.walla.co.il,https://www.walla.co.il/rss/feed/news/world,חדשות בעולם,30,False,True
@@ -111,11 +114,13 @@ davar1.co.il,davar1.co.il,https://www.davar1.co.il/feed/,,0,True,False
 הבלוג של אלי ציפורי,elizipori.co.il,https://elizipori.co.il/feed/,האתר של אלי ציפורי,12,True,True
 עמקניוז,emeknews.co.il,https://emeknews.co.il/feed/,עמקניוז – חדשות העמק,10,True,True
 אמס,emess.co.il,https://www.emess.co.il/feed,אמס MS,50,True,True
+Globes - Israel Business News,en.globes.co.il,https://en.globes.co.il/WebService/Rss/RssFeeder.asmx/FeederNode?iID=942,Front - Globes,10,True,True
 "אפוק - מגזין מרחיב דעת, מעורר מחשבה",epoch.org.il,https://epoch.org.il/feed/,"אפוק – מגזין מרחיב דעת, מעורר מחשבה",999,True,True
 TradingView,es.tradingview.com,https://es.tradingview.com/feed/,TradingView Ideas,30,True,True
 eset.com,eset.com,https://support-feed.eset.com/news,Support News,98,True,True
 EuroMix,euromix.co.il,https://www.euromix.co.il/feed/,EuroMix,250,True,True
 The European Times,europeantimes.news,https://europeantimes.news/feed/,The European Times,40,True,True
+שוונג,event.shvoong.co.il,https://event.shvoong.co.il/feed/,לוח אירועי הספורט בישראל,0,True,True
 Fabryka Norblina,fabrykanorblina.pl,https://fabrykanorblina.pl/feed/,Fabryka Norblina,10,True,True
 וואלה אופנה,fashion.walla.co.il,https://www.walla.co.il/rss/feed/news,חדשות,30,True,True
 וואלה אופנה,fashion.walla.co.il,https://www.walla.co.il/rss/feed/news/israel,חדשות בארץ,30,False,True
@@ -183,6 +188,7 @@ hakolhayehudi.co.il,hakolhayehudi.co.il,https://www.hakolhayehudi.co.il/rss/%D7%
 harish.co.il,harish.co.il,https://www.harish.co.il/feed,חריש סיטי,10,True,True
 Hayadan,hayadan.org.il,https://www.hayadan.org.il/feed,הידען – Hayadan,50,True,True
 Chabad,he.chabad.org,https://www.chabad.org/tools/rss/itunes/seriesrss_cdo/scope/4100607/variant/22874,ChabadTalk Podcast,95,True,True
+המרכז הירושלמי לענייני חוץ וביטחון,he.jcfa.org,https://he.jcfa.org/feed/,המרכז הירושלמי לענייני חוץ וביטחון,10,True,True
 וואלה בריאות,healthy.walla.co.il,https://www.walla.co.il/rss/feed/news,חדשות,30,True,True
 וואלה בריאות,healthy.walla.co.il,https://www.walla.co.il/rss/feed/news/israel,חדשות בארץ,30,False,True
 וואלה בריאות,healthy.walla.co.il,https://www.walla.co.il/rss/feed/news/world,חדשות בעולם,30,False,True
@@ -231,9 +237,12 @@ kabbalah.co.il,kabbalah.co.il,https://kabbalah.co.il/feed/,מרכז הקבלה,0
 כאן 11,kan.org.il,https://www.kan.org.il/api/newsflash/v2/Newsflash,,33,True,True
 כאן נעים,kanisrael.co.il,https://kanisrael.co.il/feed/,כאן ישראל | kanisrael | כאן נעים | kan-naim,20,True,True
 Kantesti AI Blood Test Analyzer,kantesti.net,https://www.kantesti.net/feed/,"AI Blood Test Analyzer Free – Lab Interpretation, Made in Germany",10,True,True
+keif.co.il,keif.co.il,https://keif.co.il/feed/,כיף,10,True,True
 כפרניק,kfarnik.co.il,https://kfarnik.co.il/feed/,כפרניק,10,True,True
+כפר סבא ניוז,kfarsaba.news,https://kfarsaba.news/feed/,כפר סבא ניוז,10,True,True
 כיכר השבת,kikar.co.il,https://a.kikar.co.il/v1/rss/articles/latest/rss2,כיכר השבת,49,True,True
 כיפה,kipa.co.il,https://www.kipa.co.il/feed/,כיפה - אתר החדשות המוביל במגזר הדתי,50,True,True
+Hassan KOHEN,kohenavocats.com,https://kohenavocats.com/feed/,Hassan KOHEN,10,True,True
 קול ברמה,kol-barama.co.il,https://kol-barama.co.il/feed/,רדיו קול ברמה,4,True,True
 kvishim.co.il,kvishim.co.il,https://kvishim.co.il/feed/,כבישים,10,True,True
 לדעת,ladaat.co,https://ladaat.co/?feed=rss2,לדעת,10,True,True
@@ -241,6 +250,7 @@ Letem světem Applem,letemsvetemapplem.eu,https://www.letemsvetemapplem.eu/feed/
 sponser.co.il,m.sponser.co.il,https://www.sponser.co.il/Content_rss_articles.aspx?CatId=7,חדשות שוק ההון,15,True,True
 sponser.co.il,m.sponser.co.il,https://www.sponser.co.il/Content_rss_articles.aspx?CatId=4,חדשות כלכלה,0,False,True
 sponser.co.il,m.sponser.co.il,https://www.sponser.co.il/Content_rss_articles.aspx?CatId=5,וול סטריט וגלובל,4,False,True
+Vgames.co.il,m.vgames.co.il,https://vgames.co.il/rss,Vgames.co.il - אתר משחקים הגדול בישראל,10,True,True
 מרכז העניינים,m24.co.il,https://m24.co.il/feed/,מרכז העניינים – חדשות טבעון והסביבה,10,True,True
 מעריב,maariv.co.il,https://www.maariv.co.il/rss/feed,maariv.co.il - חדשות מהארץ והעולם,20,True,True
 מועדון הכדורגל מכבי תל אביב,maccabi-tlv.co.il,https://www.maccabi-tlv.co.il/feed,מועדון הכדורגל מכבי תל אביב,10,True,True
@@ -284,6 +294,7 @@ Microsoft,microsoft.com,https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/
 מידה,mida.org.il,https://mida.org.il/feed/,מידה,100,True,True
 Middle East Eye,middleeasteye.net,https://www.middleeasteye.net/rss,Section Feed,20,True,True
 MiGFlug,migflug.com,https://migflug.com/feed/,MiGFlug,5,True,True
+משפטי,mishpati.co.il,https://www.mishpati.co.il/rss,Mishpati,20,True,True
 חדשות מבזק לייב,mivzaklive.co.il,https://www.mivzaklive.co.il/feed,חדשות מבזק לייב,10,True,True
 mnews.co.il,mnews.co.il,https://mnews.co.il/feed/,מודיעין ניוז,10,True,True
 mako.co.il,mobile.mako.co.il,https://rcs.mako.co.il/rss/news-military.xml,חדשות - פוליטי,20,True,True
@@ -313,6 +324,7 @@ mako.co.il,mobile.mako.co.il,https://rcs.mako.co.il/rss/3280f8e4874a5110VgnVCM10
 "מרכז הנדל""ן",nadlancenter.co.il,https://www.nadlancenter.co.il/rss/main,ראשי,11,True,True
 nehzat.ir,nehzat.ir,https://nehzat.ir/news.rss,جدیدترین اخبار,50,True,True
 נתניה נט,netanyanet.co.il,https://www.netanyanet.co.il/?format=feed&type=rss,נתניה נט - כל העיר בקליק אחד!,0,True,True
+New-Tech OnLine,new-techonline.com,https://www.new-techonline.com/feed/,New-Tech OnLine,10,True,True
 האוניברסיטה העברית בירושלים,new.huji.ac.il,https://new.huji.ac.il/feed,הזנת אתר,10,True,True
 עניין מרכזי,news-israel.net,https://www.news-israel.net/feed/,עניין מרכזי,10,True,True
 Bitcoin News,news.bitcoin.com,https://news.bitcoin.com/feed/,Bitcoin News,10,True,True
@@ -327,6 +339,7 @@ Bitcoin News,news.bitcoin.com,https://news.bitcoin.com/feed/,Bitcoin News,10,Tru
 וואלה חדשות,news.walla.co.il,https://www.walla.co.il/rss/feed/news/donotmiss,אסור לפספס,30,False,True
 וואלה חדשות,news.walla.co.il,https://www.walla.co.il/rss/feed/news/opinions,דעות ופרשנויות,30,False,True
 חדשות אפס שמונה,news08.net,https://www.news08.net/feed/,חדשות 08,15,True,True
+NGO Monitor,ngo-monitor.org,https://ngo-monitor.org/feed/,ngomonitor,10,True,True
 nhn.co.il,nhn.co.il,https://nhn.co.il/feed/,השרון הצפוני NHN – מקומון בחדרה | מקומון בפרדס חנה כרכור | מקומון באור עקיבא,55,True,True
 נוסח תימן,nosachteiman.co.il,https://nosachteiman.co.il/feed/,נוסח תימן • המרכז להפצת יהדות תימן,48,True,True
 نورنیوز,nournews.ir,https://nournews.ir/feeds/,نورنیوز,30,True,True
@@ -335,6 +348,7 @@ nziv.net,nziv.net,https://nziv.net/feed/,Nziv.net,10,True,True
 ONE,one.co.il,https://www.one.co.il/rss,ONE,53,True,True
 אונו ניוז,ononews.co.il,https://ononews.co.il/feed/,| אונו News,10,True,True
 OpenAI,openai.com,https://openai.com/news/rss.xml,OpenAI News,1341,True,True
+Academy of Motion Picture Arts and Sciences,oscars.org,https://www.oscars.org/rss.xml,"Oscars.org | Academy of Motion Picture Arts and Sciences - Official site of the Academy with history and general information on the Academy Awards, as well as photographs, events and screenings, and press releases.",1,True,True
 www.out.tv,out.tv,https://www.out.tv/nieuws/rss,Current month news,0,True,True
 רשות הטבע והגנים,parks.org.il,https://www.parks.org.il/feed,רשות הטבע והגנים,5,True,True
 Pars Today,parstoday.ir,https://parstoday.ir/rss,PARS TODAY,0,True,True

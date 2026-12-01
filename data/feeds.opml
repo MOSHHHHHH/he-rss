@@ -37,9 +37,11 @@
       <outline type="rss" text="כביש / ספורט" title="כביש / ספורט" xmlUrl="https://www.4x4.co.il/rss/road.xml" htmlUrl="https://www.4x4.co.il" />
       <outline type="rss" text="טיפוס הרים" title="טיפוס הרים" xmlUrl="https://www.4x4.co.il/rss/mountaineering.xml" htmlUrl="https://www.4x4.co.il" />
     </outline>
+    <outline type="rss" text="954.co.il" title="954.co.il" xmlUrl="https://954.co.il/?feed=rss2" htmlUrl="https://954.co.il" />
     <outline type="rss" text="96fm.co.il" title="96fm.co.il" xmlUrl="https://96fm.co.il/feed/" htmlUrl="https://96fm.co.il" />
     <outline type="rss" text="- 970 חדשות חיפה" title="- 970 חדשות חיפה" xmlUrl="https://970.co.il/?feed=rss2" htmlUrl="https://970.co.il" />
     <outline type="rss" text="Aeroflap" title="Aeroflap" xmlUrl="https://www.aeroflap.com.br/feed/" htmlUrl="https://aeroflap.com.br" />
+    <outline type="rss" text="אולמרקטינג" title="אולמרקטינג" xmlUrl="https://www.allmarketing.co.il/feed/" htmlUrl="https://www.allmarketing.co.il" />
     <outline type="rss" text="جريدة القدس" title="جريدة القدس" xmlUrl="https://alquds.com/ar/feed" htmlUrl="https://alquds.com" />
     <outline type="rss" text="Apollo Hospitals" title="Apollo Hospitals" xmlUrl="https://www.apollohospitals.com/rss.xml" htmlUrl="https://www.apollohospitals.com" />
     <outline type="rss" text="המזרח התיכון לאן? | הבלוג של יוני בן מנחם" title="המזרח התיכון לאן? | הבלוג של יוני בן מנחם" xmlUrl="https://arabexpert.co.il/feed/" htmlUrl="https://arabexpert.co.il" />
@@ -83,6 +85,7 @@
     <outline type="rss" text="חדשות באר שבע והנגב" title="חדשות באר שבע והנגב" xmlUrl="https://br7news.co.il/rss" htmlUrl="https://br7news.co.il" />
     <outline type="rss" text="BroadwayWorld" title="BroadwayWorld" xmlUrl="https://www.broadwayworld.com/feed_all_bway.php" htmlUrl="https://www.broadwayworld.com" />
     <outline type="rss" text="btl.gov.il" title="btl.gov.il" xmlUrl="https://www.btl.gov.il:443/About/_layouts/15/RssPage.aspx?mode=1" htmlUrl="http://www.btl.gov.il" />
+    <outline type="rss" text="B'Tselem" title="B'Tselem" xmlUrl="https://www.btselem.org/rss" htmlUrl="https://www.btselem.org" />
     <outline text="וואלה רכב" title="וואלה רכב">
       <outline type="rss" text="חדשות" title="חדשות" xmlUrl="https://www.walla.co.il/rss/feed/news" htmlUrl="https://cars.walla.co.il" />
       <outline type="rss" text="חדשות בארץ" title="חדשות בארץ" xmlUrl="https://www.walla.co.il/rss/feed/news/israel" htmlUrl="https://cars.walla.co.il" />
@@ -132,11 +135,13 @@
     <outline type="rss" text="הבלוג של אלי ציפורי" title="הבלוג של אלי ציפורי" xmlUrl="https://elizipori.co.il/feed/" htmlUrl="https://elizipori.co.il" />
     <outline type="rss" text="עמקניוז" title="עמקניוז" xmlUrl="https://emeknews.co.il/feed/" htmlUrl="https://emeknews.co.il" />
     <outline type="rss" text="אמס" title="אמס" xmlUrl="https://www.emess.co.il/feed" htmlUrl="https://www.emess.co.il" />
+    <outline type="rss" text="Globes - Israel Business News" title="Globes - Israel Business News" xmlUrl="https://en.globes.co.il/WebService/Rss/RssFeeder.asmx/FeederNode?iID=942" htmlUrl="https://en.globes.co.il" />
     <outline type="rss" text="אפוק - מגזין מרחיב דעת, מעורר מחשבה" title="אפוק - מגזין מרחיב דעת, מעורר מחשבה" xmlUrl="https://epoch.org.il/feed/" htmlUrl="https://epoch.org.il" />
     <outline type="rss" text="TradingView" title="TradingView" xmlUrl="https://es.tradingview.com/feed/" htmlUrl="https://es.tradingview.com" />
     <outline type="rss" text="eset.com" title="eset.com" xmlUrl="https://support-feed.eset.com/news" htmlUrl="https://www.eset.com" />
     <outline type="rss" text="EuroMix" title="EuroMix" xmlUrl="https://www.euromix.co.il/feed/" htmlUrl="https://www.euromix.co.il" />
     <outline type="rss" text="The European Times" title="The European Times" xmlUrl="https://europeantimes.news/feed/" htmlUrl="https://www.europeantimes.news" />
+    <outline type="rss" text="שוונג" title="שוונג" xmlUrl="https://event.shvoong.co.il/feed/" htmlUrl="https://event.shvoong.co.il" />
     <outline type="rss" text="Fabryka Norblina" title="Fabryka Norblina" xmlUrl="https://fabrykanorblina.pl/feed/" htmlUrl="https://fabrykanorblina.pl" />
     <outline text="וואלה אופנה" title="וואלה אופנה">
       <outline type="rss" text="חדשות" title="חדשות" xmlUrl="https://www.walla.co.il/rss/feed/news" htmlUrl="https://fashion.walla.co.il" />
@@ -214,6 +219,7 @@
     <outline type="rss" text="harish.co.il" title="harish.co.il" xmlUrl="https://www.harish.co.il/feed" htmlUrl="https://www.harish.co.il" />
     <outline type="rss" text="Hayadan" title="Hayadan" xmlUrl="https://www.hayadan.org.il/feed" htmlUrl="https://www.hayadan.org.il" />
     <outline type="rss" text="Chabad" title="Chabad" xmlUrl="https://www.chabad.org/tools/rss/itunes/seriesrss_cdo/scope/4100607/variant/22874" htmlUrl="https://he.chabad.org" />
+    <outline type="rss" text="המרכז הירושלמי לענייני חוץ וביטחון" title="המרכז הירושלמי לענייני חוץ וביטחון" xmlUrl="https://he.jcfa.org/feed/" htmlUrl="https://he.jcfa.org" />
     <outline text="וואלה בריאות" title="וואלה בריאות">
       <outline type="rss" text="חדשות" title="חדשות" xmlUrl="https://www.walla.co.il/rss/feed/news" htmlUrl="https://healthy.walla.co.il" />
       <outline type="rss" text="חדשות בארץ" title="חדשות בארץ" xmlUrl="https://www.walla.co.il/rss/feed/news/israel" htmlUrl="https://healthy.walla.co.il" />
@@ -266,9 +272,12 @@
     <outline type="rss" text="כאן 11" title="כאן 11" xmlUrl="https://www.kan.org.il/api/newsflash/v2/Newsflash" htmlUrl="https://www.kan.org.il" />
     <outline type="rss" text="כאן נעים" title="כאן נעים" xmlUrl="https://kanisrael.co.il/feed/" htmlUrl="https://kanisrael.co.il" />
     <outline type="rss" text="Kantesti AI Blood Test Analyzer" title="Kantesti AI Blood Test Analyzer" xmlUrl="https://www.kantesti.net/feed/" htmlUrl="https://www.kantesti.net" />
+    <outline type="rss" text="keif.co.il" title="keif.co.il" xmlUrl="https://keif.co.il/feed/" htmlUrl="https://keif.co.il" />
     <outline type="rss" text="כפרניק" title="כפרניק" xmlUrl="https://kfarnik.co.il/feed/" htmlUrl="https://kfarnik.co.il" />
+    <outline type="rss" text="כפר סבא ניוז" title="כפר סבא ניוז" xmlUrl="https://kfarsaba.news/feed/" htmlUrl="https://kfarsaba.news" />
     <outline type="rss" text="כיכר השבת" title="כיכר השבת" xmlUrl="https://a.kikar.co.il/v1/rss/articles/latest/rss2" htmlUrl="https://www.kikar.co.il" />
     <outline type="rss" text="כיפה" title="כיפה" xmlUrl="https://www.kipa.co.il/feed/" htmlUrl="https://www.kipa.co.il" />
+    <outline type="rss" text="Hassan KOHEN" title="Hassan KOHEN" xmlUrl="https://kohenavocats.com/feed/" htmlUrl="https://kohenavocats.com" />
     <outline type="rss" text="קול ברמה" title="קול ברמה" xmlUrl="https://kol-barama.co.il/feed/" htmlUrl="https://kol-barama.co.il" />
     <outline type="rss" text="kvishim.co.il" title="kvishim.co.il" xmlUrl="https://kvishim.co.il/feed/" htmlUrl="https://kvishim.co.il" />
     <outline type="rss" text="לדעת" title="לדעת" xmlUrl="https://ladaat.co/?feed=rss2" htmlUrl="https://ladaat.co" />
@@ -278,6 +287,7 @@
       <outline type="rss" text="חדשות כלכלה" title="חדשות כלכלה" xmlUrl="https://www.sponser.co.il/Content_rss_articles.aspx?CatId=4" htmlUrl="https://m.sponser.co.il" />
       <outline type="rss" text="וול סטריט וגלובל" title="וול סטריט וגלובל" xmlUrl="https://www.sponser.co.il/Content_rss_articles.aspx?CatId=5" htmlUrl="https://m.sponser.co.il" />
     </outline>
+    <outline type="rss" text="Vgames.co.il" title="Vgames.co.il" xmlUrl="https://vgames.co.il/rss" htmlUrl="https://m.vgames.co.il" />
     <outline type="rss" text="מרכז העניינים" title="מרכז העניינים" xmlUrl="https://m24.co.il/feed/" htmlUrl="https://m24.co.il" />
     <outline type="rss" text="מעריב" title="מעריב" xmlUrl="https://www.maariv.co.il/rss/feed" htmlUrl="https://www.maariv.co.il" />
     <outline type="rss" text="מועדון הכדורגל מכבי תל אביב" title="מועדון הכדורגל מכבי תל אביב" xmlUrl="https://www.maccabi-tlv.co.il/feed" htmlUrl="https://www.maccabi-tlv.co.il" />
@@ -327,6 +337,7 @@
     <outline type="rss" text="מידה" title="מידה" xmlUrl="https://mida.org.il/feed/" htmlUrl="https://mida.org.il" />
     <outline type="rss" text="Middle East Eye" title="Middle East Eye" xmlUrl="https://www.middleeasteye.net/rss" htmlUrl="https://www.middleeasteye.net" />
     <outline type="rss" text="MiGFlug" title="MiGFlug" xmlUrl="https://migflug.com/feed/" htmlUrl="https://migflug.com" />
+    <outline type="rss" text="משפטי" title="משפטי" xmlUrl="https://www.mishpati.co.il/rss" htmlUrl="https://www.mishpati.co.il" />
     <outline type="rss" text="חדשות מבזק לייב" title="חדשות מבזק לייב" xmlUrl="https://www.mivzaklive.co.il/feed" htmlUrl="https://www.mivzaklive.co.il" />
     <outline type="rss" text="mnews.co.il" title="mnews.co.il" xmlUrl="https://mnews.co.il/feed/" htmlUrl="https://mnews.co.il" />
     <outline text="mako.co.il" title="mako.co.il">
@@ -362,6 +373,7 @@
     <outline type="rss" text="מרכז הנדל&quot;ן" title="מרכז הנדל&quot;ן" xmlUrl="https://www.nadlancenter.co.il/rss/main" htmlUrl="https://www.nadlancenter.co.il" />
     <outline type="rss" text="nehzat.ir" title="nehzat.ir" xmlUrl="https://nehzat.ir/news.rss" htmlUrl="https://nehzat.ir" />
     <outline type="rss" text="נתניה נט" title="נתניה נט" xmlUrl="https://www.netanyanet.co.il/?format=feed&amp;type=rss" htmlUrl="https://www.netanyanet.co.il" />
+    <outline type="rss" text="New-Tech OnLine" title="New-Tech OnLine" xmlUrl="https://www.new-techonline.com/feed/" htmlUrl="https://www.new-techonline.com" />
     <outline type="rss" text="האוניברסיטה העברית בירושלים" title="האוניברסיטה העברית בירושלים" xmlUrl="https://new.huji.ac.il/feed" htmlUrl="https://new.huji.ac.il" />
     <outline type="rss" text="עניין מרכזי" title="עניין מרכזי" xmlUrl="https://www.news-israel.net/feed/" htmlUrl="https://www.news-israel.net" />
     <outline type="rss" text="Bitcoin News" title="Bitcoin News" xmlUrl="https://news.bitcoin.com/feed/" htmlUrl="https://news.bitcoin.com" />
@@ -378,6 +390,7 @@
       <outline type="rss" text="דעות ופרשנויות" title="דעות ופרשנויות" xmlUrl="https://www.walla.co.il/rss/feed/news/opinions" htmlUrl="https://news.walla.co.il" />
     </outline>
     <outline type="rss" text="חדשות אפס שמונה" title="חדשות אפס שמונה" xmlUrl="https://www.news08.net/feed/" htmlUrl="https://www.news08.net" />
+    <outline type="rss" text="NGO Monitor" title="NGO Monitor" xmlUrl="https://ngo-monitor.org/feed/" htmlUrl="https://ngo-monitor.org" />
     <outline type="rss" text="nhn.co.il" title="nhn.co.il" xmlUrl="https://nhn.co.il/feed/" htmlUrl="https://nhn.co.il" />
     <outline type="rss" text="נוסח תימן" title="נוסח תימן" xmlUrl="https://nosachteiman.co.il/feed/" htmlUrl="https://nosachteiman.co.il" />
     <outline type="rss" text="نورنیوز" title="نورنیوز" xmlUrl="https://nournews.ir/feeds/" htmlUrl="https://nournews.ir" />
@@ -386,6 +399,7 @@
     <outline type="rss" text="ONE" title="ONE" xmlUrl="https://www.one.co.il/rss" htmlUrl="https://www.one.co.il" />
     <outline type="rss" text="אונו ניוז" title="אונו ניוז" xmlUrl="https://ononews.co.il/feed/" htmlUrl="https://ononews.co.il" />
     <outline type="rss" text="OpenAI" title="OpenAI" xmlUrl="https://openai.com/news/rss.xml" htmlUrl="https://openai.com" />
+    <outline type="rss" text="Academy of Motion Picture Arts and Sciences" title="Academy of Motion Picture Arts and Sciences" xmlUrl="https://www.oscars.org/rss.xml" htmlUrl="https://www.oscars.org" />
     <outline type="rss" text="www.out.tv" title="www.out.tv" xmlUrl="https://www.out.tv/nieuws/rss" htmlUrl="https://www.out.tv" />
     <outline type="rss" text="רשות הטבע והגנים" title="רשות הטבע והגנים" xmlUrl="https://www.parks.org.il/feed" htmlUrl="https://www.parks.org.il" />
     <outline type="rss" text="Pars Today" title="Pars Today" xmlUrl="https://parstoday.ir/rss" htmlUrl="https://parstoday.ir" />

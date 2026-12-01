@@ -5,9 +5,11 @@
 20il.co.il,20il.co.il,https://www.20il.co.il,https://www.20il.co.il/feed/,20il,10,True,0,attempt1,2026-10-04T09:26:31+00:00
 3Druck.com,3druck.com,https://3druck.com,https://3druck.com/feed/,3Druck.com – The Independent AM Magazine,18,True,0,attempt1,2026-11-01T10:30:30+00:00
 4x4.co.il,4x4.co.il,https://www.4x4.co.il,https://www.4x4.co.il/rss/4x4.xml,שטח 4X4,20,True,3,attempt2,2026-10-04T09:24:48+00:00
+954.co.il,954.co.il,https://954.co.il,https://954.co.il/?feed=rss2,954 חדשות קריית אתא,10,True,0,attempt1,2026-12-01T20:57:34+00:00
 96fm.co.il,96fm.co.il,https://96fm.co.il,https://96fm.co.il/feed/,רדיו קול רגע,2,True,0,attempt1,2026-10-04T09:25:11+00:00
 - 970 חדשות חיפה,970.co.il,https://970.co.il,https://970.co.il/?feed=rss2,970 חדשות חיפה,10,True,0,attempt1,2026-10-04T09:26:50+00:00
 Aeroflap,aeroflap.com.br,https://aeroflap.com.br,https://www.aeroflap.com.br/feed/,,0,False,0,attempt3,2026-10-04T09:27:15+00:00
+אולמרקטינג,allmarketing.co.il,https://www.allmarketing.co.il,https://www.allmarketing.co.il/feed/,אולמרקטינג,30,True,0,attempt1,2026-12-01T20:57:34+00:00
 جريدة القدس,alquds.com,https://alquds.com,https://alquds.com/ar/feed,خلاصة جريدة القدس,30,True,0,attempt1,2026-10-04T09:22:47+00:00
 Apollo Hospitals,apollohospitals.com,https://www.apollohospitals.com,https://www.apollohospitals.com/rss.xml,Apollo Hospitals,10,True,0,attempt1,2026-10-04T09:23:49+00:00
 המזרח התיכון לאן? | הבלוג של יוני בן מנחם,arabexpert.co.il,https://arabexpert.co.il,https://arabexpert.co.il/feed/,The Middle East,10,True,0,attempt1,2026-10-04T09:21:57+00:00
@@ -30,6 +32,7 @@ blog.cloudflare.com,blog.cloudflare.com,https://blog.cloudflare.com,https://blog
 חדשות באר שבע והנגב,br7news.co.il,https://br7news.co.il,https://br7news.co.il/rss,חדשות באר שבע והנגב - BR7,25,True,0,attempt1,2026-10-04T09:20:38+00:00
 BroadwayWorld,broadwayworld.com,https://www.broadwayworld.com,https://www.broadwayworld.com/feed_all_bway.php,,0,False,0,attempt3,2026-10-04T09:25:27+00:00
 btl.gov.il,btl.gov.il,http://www.btl.gov.il,https://www.btl.gov.il:443/About/_layouts/15/RssPage.aspx?mode=1,אודות הביטוח הלאומי,7,True,0,attempt2,2026-10-04T09:27:01+00:00
+B'Tselem,btselem.org,https://www.btselem.org,https://www.btselem.org/rss,,10,True,0,attempt1,2026-12-01T20:57:20+00:00
 וואלה רכב,cars.walla.co.il,https://cars.walla.co.il,https://www.walla.co.il/rss/feed/news,חדשות,30,True,9,attempt2,2026-10-04T09:33:32+00:00
 קארטיוב,cartube.co.il,https://www.cartube.co.il,https://www.cartube.co.il/?format=feed&type=rss,קארטיוב - רכב חשמלי מבצעי רכב חדשות רכב מבחני רכב קטלוג רכב חדש ועוד - cartube,10,True,0,attempt2,2026-10-04T09:24:36+00:00
 וואלה סלבס,celebs.walla.co.il,https://celebs.walla.co.il,https://www.walla.co.il/rss/feed/news,חדשות,30,True,9,attempt2,2026-10-04T09:30:00+00:00
@@ -46,11 +49,13 @@ davar1.co.il,davar1.co.il,https://www.davar1.co.il,https://www.davar1.co.il/feed
 הבלוג של אלי ציפורי,elizipori.co.il,https://elizipori.co.il,https://elizipori.co.il/feed/,האתר של אלי ציפורי,12,True,0,attempt1,2026-10-04T09:25:39+00:00
 עמקניוז,emeknews.co.il,https://emeknews.co.il,https://emeknews.co.il/feed/,עמקניוז – חדשות העמק,10,True,0,attempt1,2026-10-04T09:21:07+00:00
 אמס,emess.co.il,https://www.emess.co.il,https://www.emess.co.il/feed,אמס MS,50,True,0,attempt1,2026-10-04T08:33:23+00:00
+Globes - Israel Business News,en.globes.co.il,https://en.globes.co.il,https://en.globes.co.il/WebService/Rss/RssFeeder.asmx/FeederNode?iID=942,Front - Globes,10,True,0,attempt3,2026-12-01T21:00:15+00:00
 "אפוק - מגזין מרחיב דעת, מעורר מחשבה",epoch.org.il,https://epoch.org.il,https://epoch.org.il/feed/,"אפוק – מגזין מרחיב דעת, מעורר מחשבה",999,True,0,attempt1,2026-10-04T09:21:17+00:00
 TradingView,es.tradingview.com,https://es.tradingview.com,https://es.tradingview.com/feed/,TradingView Ideas,30,True,0,attempt1,2026-11-01T10:31:25+00:00
 eset.com,eset.com,https://www.eset.com,https://support-feed.eset.com/news,Support News,98,True,0,attempt3,2026-10-04T09:27:18+00:00
 EuroMix,euromix.co.il,https://www.euromix.co.il,https://www.euromix.co.il/feed/,EuroMix,250,True,0,attempt1,2026-10-04T09:25:35+00:00
 The European Times,europeantimes.news,https://www.europeantimes.news,https://europeantimes.news/feed/,The European Times,40,True,0,attempt1,2026-10-04T09:24:44+00:00
+שוונג,event.shvoong.co.il,https://event.shvoong.co.il,https://event.shvoong.co.il/feed/,לוח אירועי הספורט בישראל,0,True,0,attempt1,2026-12-01T20:57:30+00:00
 Fabryka Norblina,fabrykanorblina.pl,https://fabrykanorblina.pl,https://fabrykanorblina.pl/feed/,Fabryka Norblina,10,True,0,attempt1,2026-11-01T10:30:33+00:00
 וואלה אופנה,fashion.walla.co.il,https://fashion.walla.co.il,https://www.walla.co.il/rss/feed/news,חדשות,30,True,9,attempt2,2026-10-04T09:32:17+00:00
 אבות למען צדק,father4justice.org,https://father4justice.org,https://father4justice.org/feed/,אבות למען צדק,8,True,0,attempt1,2026-10-04T09:27:42+00:00
@@ -75,6 +80,7 @@ hakolhayehudi.co.il,hakolhayehudi.co.il,https://www.hakolhayehudi.co.il,https://
 harish.co.il,harish.co.il,https://www.harish.co.il,https://www.harish.co.il/feed,חריש סיטי,10,True,0,attempt1,2026-10-04T09:26:33+00:00
 Hayadan,hayadan.org.il,https://www.hayadan.org.il,https://www.hayadan.org.il/feed,הידען – Hayadan,50,True,0,attempt1,2026-10-04T09:21:52+00:00
 Chabad,he.chabad.org,https://he.chabad.org,https://www.chabad.org/tools/rss/itunes/seriesrss_cdo/scope/4100607/variant/22874,ChabadTalk Podcast,95,True,0,attempt3,2026-10-04T09:28:38+00:00
+המרכז הירושלמי לענייני חוץ וביטחון,he.jcfa.org,https://he.jcfa.org,https://he.jcfa.org/feed/,המרכז הירושלמי לענייני חוץ וביטחון,10,True,0,attempt1,2026-12-01T20:57:19+00:00
 וואלה בריאות,healthy.walla.co.il,https://healthy.walla.co.il,https://www.walla.co.il/rss/feed/news,חדשות,30,True,9,attempt2,2026-10-04T09:32:54+00:00
 הידברות,hidabroot.org,https://www.hidabroot.org,https://www.hidabroot.org/feed,הידברות,23,True,0,attempt1,2026-10-04T09:20:30+00:00
 הסתדרות העובדים,histadrut.org.il,https://www.histadrut.org.il,https://www.histadrut.org.il/feed/,הסתדרות העובדים,0,True,0,attempt1,2026-10-04T09:25:19+00:00
@@ -106,14 +112,18 @@ kabbalah.co.il,kabbalah.co.il,https://kabbalah.co.il,https://kabbalah.co.il/feed
 כאן 11,kan.org.il,https://www.kan.org.il,https://www.kan.org.il/api/newsflash/v2/Newsflash,,33,True,0,attempt2,2026-10-04T08:32:10+00:00
 כאן נעים,kanisrael.co.il,https://kanisrael.co.il,https://kanisrael.co.il/feed/,כאן ישראל | kanisrael | כאן נעים | kan-naim,20,True,0,attempt1,2026-10-04T09:23:58+00:00
 Kantesti AI Blood Test Analyzer,kantesti.net,https://www.kantesti.net,https://www.kantesti.net/feed/,"AI Blood Test Analyzer Free – Lab Interpretation, Made in Germany",10,True,0,attempt1,2026-10-04T09:24:27+00:00
+keif.co.il,keif.co.il,https://keif.co.il,https://keif.co.il/feed/,כיף,10,True,0,attempt1,2026-12-01T20:57:19+00:00
 כפרניק,kfarnik.co.il,https://kfarnik.co.il,https://kfarnik.co.il/feed/,כפרניק,10,True,0,attempt1,2026-10-04T09:23:20+00:00
+כפר סבא ניוז,kfarsaba.news,https://kfarsaba.news,https://kfarsaba.news/feed/,כפר סבא ניוז,10,True,0,attempt1,2026-12-01T20:57:18+00:00
 כיכר השבת,kikar.co.il,https://www.kikar.co.il,https://a.kikar.co.il/v1/rss/articles/latest/rss2,כיכר השבת,49,True,0,attempt2,2026-10-04T08:31:33+00:00
 כיפה,kipa.co.il,https://www.kipa.co.il,https://www.kipa.co.il/feed/,כיפה - אתר החדשות המוביל במגזר הדתי,50,True,0,attempt1,2026-10-04T08:33:44+00:00
+Hassan KOHEN,kohenavocats.com,https://kohenavocats.com,https://kohenavocats.com/feed/,Hassan KOHEN,10,True,0,attempt1,2026-12-01T20:57:38+00:00
 קול ברמה,kol-barama.co.il,https://kol-barama.co.il,https://kol-barama.co.il/feed/,רדיו קול ברמה,4,True,0,attempt1,2026-10-04T09:20:21+00:00
 kvishim.co.il,kvishim.co.il,https://kvishim.co.il,https://kvishim.co.il/feed/,כבישים,10,True,0,attempt1,2026-10-04T09:27:42+00:00
 לדעת,ladaat.co,https://ladaat.co,https://ladaat.co/?feed=rss2,לדעת,10,True,0,attempt1,2026-10-04T09:20:44+00:00
 Letem světem Applem,letemsvetemapplem.eu,https://www.letemsvetemapplem.eu,https://www.letemsvetemapplem.eu/feed/,,17,True,0,attempt1,2026-10-04T09:23:35+00:00
 sponser.co.il,m.sponser.co.il,https://m.sponser.co.il,https://www.sponser.co.il/Content_rss_articles.aspx?CatId=7,חדשות שוק ההון,15,True,2,attempt3,2026-10-04T09:29:17+00:00
+Vgames.co.il,m.vgames.co.il,https://m.vgames.co.il,https://vgames.co.il/rss,Vgames.co.il - אתר משחקים הגדול בישראל,10,True,0,attempt2,2026-12-01T20:57:55+00:00
 מרכז העניינים,m24.co.il,https://m24.co.il,https://m24.co.il/feed/,מרכז העניינים – חדשות טבעון והסביבה,10,True,0,attempt1,2026-10-04T09:27:14+00:00
 מעריב,maariv.co.il,https://www.maariv.co.il,https://www.maariv.co.il/rss/feed,maariv.co.il - חדשות מהארץ והעולם,20,True,0,attempt1,2026-10-04T08:30:44+00:00
 מועדון הכדורגל מכבי תל אביב,maccabi-tlv.co.il,https://www.maccabi-tlv.co.il,https://www.maccabi-tlv.co.il/feed,מועדון הכדורגל מכבי תל אביב,10,True,0,attempt1,2026-10-04T09:23:24+00:00
@@ -130,6 +140,7 @@ Microsoft,microsoft.com,https://www.microsoft.com,https://techcommunity.microsof
 מידה,mida.org.il,https://mida.org.il,https://mida.org.il/feed/,מידה,100,True,0,attempt1,2026-10-04T09:23:24+00:00
 Middle East Eye,middleeasteye.net,https://www.middleeasteye.net,https://www.middleeasteye.net/rss,Section Feed,20,True,0,attempt1,2026-11-01T10:31:00+00:00
 MiGFlug,migflug.com,https://migflug.com,https://migflug.com/feed/,MiGFlug,5,True,0,attempt1,2026-10-04T09:27:03+00:00
+משפטי,mishpati.co.il,https://www.mishpati.co.il,https://www.mishpati.co.il/rss,Mishpati,20,True,0,attempt1,2026-12-01T20:57:25+00:00
 חדשות מבזק לייב,mivzaklive.co.il,https://www.mivzaklive.co.il,https://www.mivzaklive.co.il/feed,חדשות מבזק לייב,10,True,0,attempt1,2026-10-04T09:23:54+00:00
 mnews.co.il,mnews.co.il,https://mnews.co.il,https://mnews.co.il/feed/,מודיעין ניוז,10,True,0,attempt1,2026-10-04T09:24:03+00:00
 mako.co.il,mobile.mako.co.il,https://mobile.mako.co.il,https://rcs.mako.co.il/rss/news-military.xml,חדשות - פוליטי,20,True,9,attempt2,2026-10-04T09:29:16+00:00
@@ -138,11 +149,13 @@ mako.co.il,mobile.mako.co.il,https://mobile.mako.co.il,https://rcs.mako.co.il/rs
 "מרכז הנדל""ן",nadlancenter.co.il,https://www.nadlancenter.co.il,https://www.nadlancenter.co.il/rss/main,ראשי,11,True,0,attempt1,2026-10-04T09:21:03+00:00
 nehzat.ir,nehzat.ir,https://nehzat.ir,https://nehzat.ir/news.rss,جدیدترین اخبار,50,True,0,attempt1,2026-11-01T10:31:22+00:00
 נתניה נט,netanyanet.co.il,https://www.netanyanet.co.il,https://www.netanyanet.co.il/?format=feed&type=rss,נתניה נט - כל העיר בקליק אחד!,0,True,0,attempt2,2026-10-04T09:21:49+00:00
+New-Tech OnLine,new-techonline.com,https://www.new-techonline.com,https://www.new-techonline.com/feed/,New-Tech OnLine,10,True,0,attempt1,2026-12-01T20:57:21+00:00
 האוניברסיטה העברית בירושלים,new.huji.ac.il,https://new.huji.ac.il,https://new.huji.ac.il/feed,הזנת אתר,10,True,0,attempt1,2026-10-04T09:27:23+00:00
 עניין מרכזי,news-israel.net,https://www.news-israel.net,https://www.news-israel.net/feed/,עניין מרכזי,10,True,0,attempt1,2026-10-04T09:25:18+00:00
 Bitcoin News,news.bitcoin.com,https://news.bitcoin.com,https://news.bitcoin.com/feed/,Bitcoin News,10,True,0,attempt1,2026-10-04T09:24:44+00:00
 וואלה חדשות,news.walla.co.il,https://news.walla.co.il,https://www.walla.co.il/rss/feed/news,חדשות,30,True,9,attempt2,2026-10-04T09:33:39+00:00
 חדשות אפס שמונה,news08.net,https://www.news08.net,https://www.news08.net/feed/,חדשות 08,15,True,0,attempt1,2026-10-04T09:21:30+00:00
+NGO Monitor,ngo-monitor.org,https://ngo-monitor.org,https://ngo-monitor.org/feed/,ngomonitor,10,True,0,attempt1,2026-12-01T20:57:28+00:00
 nhn.co.il,nhn.co.il,https://nhn.co.il,https://nhn.co.il/feed/,השרון הצפוני NHN – מקומון בחדרה | מקומון בפרדס חנה כרכור | מקומון באור עקיבא,55,True,0,attempt1,2026-10-04T09:27:49+00:00
 נוסח תימן,nosachteiman.co.il,https://nosachteiman.co.il,https://nosachteiman.co.il/feed/,נוסח תימן • המרכז להפצת יהדות תימן,48,True,0,attempt1,2026-10-04T09:25:41+00:00
 نورنیوز,nournews.ir,https://nournews.ir,https://nournews.ir/feeds/,نورنیوز,30,True,0,attempt1,2026-10-04T09:22:31+00:00
@@ -151,6 +164,7 @@ nziv.net,nziv.net,https://nziv.net,https://nziv.net/feed/,Nziv.net,10,True,0,att
 ONE,one.co.il,https://www.one.co.il,https://www.one.co.il/rss,ONE,53,True,0,attempt1,2026-10-04T09:21:04+00:00
 אונו ניוז,ononews.co.il,https://ononews.co.il,https://ononews.co.il/feed/,| אונו News,10,True,0,attempt1,2026-10-04T09:23:17+00:00
 OpenAI,openai.com,https://openai.com,https://openai.com/news/rss.xml,OpenAI News,1341,True,0,attempt2,2026-11-01T10:31:07+00:00
+Academy of Motion Picture Arts and Sciences,oscars.org,https://www.oscars.org,https://www.oscars.org/rss.xml,"Oscars.org | Academy of Motion Picture Arts and Sciences - Official site of the Academy with history and general information on the Academy Awards, as well as photographs, events and screenings, and press releases.",1,True,0,attempt1,2026-12-01T20:57:41+00:00
 www.out.tv,out.tv,https://www.out.tv,https://www.out.tv/nieuws/rss,Current month news,0,True,0,attempt2,2026-11-01T10:31:07+00:00
 רשות הטבע והגנים,parks.org.il,https://www.parks.org.il,https://www.parks.org.il/feed,רשות הטבע והגנים,5,True,0,attempt1,2026-10-04T09:25:18+00:00
 Pars Today,parstoday.ir,https://parstoday.ir,https://parstoday.ir/rss,PARS TODAY,0,True,0,attempt1,2026-10-04T09:22:42+00:00

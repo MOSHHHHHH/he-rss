@@ -238,6 +238,18 @@
     "v": 2,
     "verified": true
   },
+  "954.co.il": {
+    "checked_at": "2026-12-01T20:57:34+00:00",
+    "entries": 10,
+    "homepage": "https://954.co.il",
+    "method": "attempt1",
+    "name": "954.co.il",
+    "status": "found",
+    "title": "954 חדשות קריית אתא",
+    "url": "https://954.co.il/?feed=rss2",
+    "v": 2,
+    "verified": true
+  },
   "96fm.co.il": {
     "checked_at": "2026-10-04T09:25:11+00:00",
     "entries": 2,
@@ -281,6 +293,18 @@
     "v": 2,
     "verified": false
   },
+  "allmarketing.co.il": {
+    "checked_at": "2026-12-01T20:57:34+00:00",
+    "entries": 30,
+    "homepage": "https://www.allmarketing.co.il",
+    "method": "attempt1",
+    "name": "אולמרקטינג",
+    "status": "found",
+    "title": "אולמרקטינג",
+    "url": "https://www.allmarketing.co.il/feed/",
+    "v": 2,
+    "verified": true
+  },
   "alondon.net": {
     "checked_at": "2026-10-04T09:27:11+00:00",
     "homepage": "https://alondon.net",
@@ -323,6 +347,13 @@
     "url": "https://arabexpert.co.il/feed/",
     "v": 2,
     "verified": true
+  },
+  "arimnews.co.il": {
+    "checked_at": "2026-12-01T20:57:22+00:00",
+    "homepage": "https://www.arimnews.co.il",
+    "name": "ערים רחובות",
+    "status": "not_found",
+    "v": 2
   },
   "armstronginstitute.org": {
     "checked_at": "2026-10-04T09:27:04+00:00",
@@ -428,6 +459,13 @@
     "checked_at": "2026-10-04T09:27:17+00:00",
     "homepage": "https://ashkelonim.co.il",
     "name": "ashkelonim.co.il",
+    "status": "not_found",
+    "v": 2
+  },
+  "ashqelon.net": {
+    "checked_at": "2026-12-01T20:57:35+00:00",
+    "homepage": "https://www.ashqelon.net",
+    "name": "אשקלון נט",
     "status": "not_found",
     "v": 2
   },
@@ -746,6 +784,18 @@
     "status": "found",
     "title": "אודות הביטוח הלאומי",
     "url": "https://www.btl.gov.il:443/About/_layouts/15/RssPage.aspx?mode=1",
+    "v": 2,
+    "verified": true
+  },
+  "btselem.org": {
+    "checked_at": "2026-12-01T20:57:20+00:00",
+    "entries": 10,
+    "homepage": "https://www.btselem.org",
+    "method": "attempt1",
+    "name": "B'Tselem",
+    "status": "found",
+    "title": "",
+    "url": "https://www.btselem.org/rss",
     "v": 2,
     "verified": true
   },
@@ -1210,6 +1260,18 @@
     "title": "אמס MS",
     "url": "https://www.emess.co.il/feed"
   },
+  "en.globes.co.il": {
+    "checked_at": "2026-12-01T21:00:15+00:00",
+    "entries": 10,
+    "homepage": "https://en.globes.co.il",
+    "method": "attempt3",
+    "name": "Globes - Israel Business News",
+    "status": "found",
+    "title": "Front - Globes",
+    "url": "https://en.globes.co.il/WebService/Rss/RssFeeder.asmx/FeederNode?iID=942",
+    "v": 2,
+    "verified": true
+  },
   "epoch.org.il": {
     "checked_at": "2026-10-04T09:21:17+00:00",
     "entries": 999,
@@ -1267,6 +1329,18 @@
     "status": "found",
     "title": "The European Times",
     "url": "https://europeantimes.news/feed/",
+    "v": 2,
+    "verified": true
+  },
+  "event.shvoong.co.il": {
+    "checked_at": "2026-12-01T20:57:30+00:00",
+    "entries": 0,
+    "homepage": "https://event.shvoong.co.il",
+    "method": "attempt1",
+    "name": "שוונג",
+    "status": "found",
+    "title": "לוח אירועי הספורט בישראל",
+    "url": "https://event.shvoong.co.il/feed/",
     "v": 2,
     "verified": true
   },
@@ -1626,6 +1700,13 @@
     "v": 2,
     "verified": true
   },
+  "gisha.org": {
+    "checked_at": "2026-12-01T20:57:21+00:00",
+    "homepage": "https://gisha.org",
+    "name": "גישה",
+    "status": "not_found",
+    "v": 2
+  },
   "globenewswire.com": {
     "checked_at": "2026-10-04T09:24:10+00:00",
     "entries": 20,
@@ -1697,6 +1778,13 @@
     "url": "https://www.gov.il/he/Departments/ministry_of_communications/RSS",
     "v": 2,
     "verified": false
+  },
+  "gov.uk": {
+    "checked_at": "2026-12-01T20:57:39+00:00",
+    "homepage": "https://www.gov.uk",
+    "name": "GOV.UK",
+    "status": "not_found",
+    "v": 2
   },
   "gplanet.co.il": {
     "checked_at": "2026-10-04T09:23:46+00:00",
@@ -1917,6 +2005,13 @@
     "status": "not_found",
     "v": 2
   },
+  "hashikma-holon.co.il": {
+    "checked_at": "2026-12-01T20:57:27+00:00",
+    "homepage": "https://www.hashikma-holon.co.il",
+    "name": "השקמה חולון",
+    "status": "not_found",
+    "v": 2
+  },
   "hashikma-rishon.co.il": {
     "checked_at": "2026-10-04T09:27:44+00:00",
     "homepage": "https://www.hashikma-rishon.co.il",
@@ -1945,6 +2040,18 @@
     "status": "found",
     "title": "ChabadTalk Podcast",
     "url": "https://www.chabad.org/tools/rss/itunes/seriesrss_cdo/scope/4100607/variant/22874",
+    "v": 2,
+    "verified": true
+  },
+  "he.jcfa.org": {
+    "checked_at": "2026-12-01T20:57:19+00:00",
+    "entries": 10,
+    "homepage": "https://he.jcfa.org",
+    "method": "attempt1",
+    "name": "המרכז הירושלמי לענייני חוץ וביטחון",
+    "status": "found",
+    "title": "המרכז הירושלמי לענייני חוץ וביטחון",
+    "url": "https://he.jcfa.org/feed/",
     "v": 2,
     "verified": true
   },
@@ -2546,6 +2653,18 @@
     "v": 2,
     "verified": true
   },
+  "keif.co.il": {
+    "checked_at": "2026-12-01T20:57:19+00:00",
+    "entries": 10,
+    "homepage": "https://keif.co.il",
+    "method": "attempt1",
+    "name": "keif.co.il",
+    "status": "found",
+    "title": "כיף",
+    "url": "https://keif.co.il/feed/",
+    "v": 2,
+    "verified": true
+  },
   "kfar-saba.muni.il": {
     "checked_at": "2026-10-04T09:23:40+00:00",
     "homepage": "https://www.kfar-saba.muni.il",
@@ -2562,6 +2681,18 @@
     "status": "found",
     "title": "כפרניק",
     "url": "https://kfarnik.co.il/feed/",
+    "v": 2,
+    "verified": true
+  },
+  "kfarsaba.news": {
+    "checked_at": "2026-12-01T20:57:18+00:00",
+    "entries": 10,
+    "homepage": "https://kfarsaba.news",
+    "method": "attempt1",
+    "name": "כפר סבא ניוז",
+    "status": "found",
+    "title": "כפר סבא ניוז",
+    "url": "https://kfarsaba.news/feed/",
     "v": 2,
     "verified": true
   },
@@ -2587,6 +2718,18 @@
     "name": "קק\"ל",
     "status": "not_found",
     "v": 2
+  },
+  "kohenavocats.com": {
+    "checked_at": "2026-12-01T20:57:38+00:00",
+    "entries": 10,
+    "homepage": "https://kohenavocats.com",
+    "method": "attempt1",
+    "name": "Hassan KOHEN",
+    "status": "found",
+    "title": "Hassan KOHEN",
+    "url": "https://kohenavocats.com/feed/",
+    "v": 2,
+    "verified": true
   },
   "kol-barama.co.il": {
     "checked_at": "2026-10-04T09:20:21+00:00",
@@ -2696,6 +2839,18 @@
     "name": "Sport5",
     "status": "not_found",
     "v": 2
+  },
+  "m.vgames.co.il": {
+    "checked_at": "2026-12-01T20:57:55+00:00",
+    "entries": 10,
+    "homepage": "https://m.vgames.co.il",
+    "method": "attempt2",
+    "name": "Vgames.co.il",
+    "status": "found",
+    "title": "Vgames.co.il - אתר משחקים הגדול בישראל",
+    "url": "https://vgames.co.il/rss",
+    "v": 2,
+    "verified": true
   },
   "m24.co.il": {
     "checked_at": "2026-10-04T09:27:14+00:00",
@@ -3061,6 +3216,13 @@
     "status": "not_found",
     "v": 2
   },
+  "mexc.com": {
+    "checked_at": "2026-12-01T20:57:36+00:00",
+    "homepage": "https://www.mexc.com",
+    "name": "MEXC",
+    "status": "not_found",
+    "v": 2
+  },
   "microsoft.com": {
     "checked_at": "2026-11-01T10:31:40+00:00",
     "entries": 20,
@@ -3113,6 +3275,18 @@
     "status": "found",
     "title": "MiGFlug",
     "url": "https://migflug.com/feed/",
+    "v": 2,
+    "verified": true
+  },
+  "mishpati.co.il": {
+    "checked_at": "2026-12-01T20:57:25+00:00",
+    "entries": 20,
+    "homepage": "https://www.mishpati.co.il",
+    "method": "attempt1",
+    "name": "משפטי",
+    "status": "found",
+    "title": "Mishpati",
+    "url": "https://www.mishpati.co.il/rss",
     "v": 2,
     "verified": true
   },
@@ -3272,6 +3446,13 @@
     "checked_at": "2026-10-04T09:27:20+00:00",
     "homepage": "https://www.mygdera.co.il",
     "name": "mygdera.co.il",
+    "status": "not_found",
+    "v": 2
+  },
+  "mylist.co.il": {
+    "checked_at": "2026-12-01T20:58:16+00:00",
+    "homepage": "https://www.mylist.co.il",
+    "name": "מייליסט",
     "status": "not_found",
     "v": 2
   },
@@ -3435,6 +3616,18 @@
     "status": "not_found",
     "v": 2
   },
+  "new-techonline.com": {
+    "checked_at": "2026-12-01T20:57:21+00:00",
+    "entries": 10,
+    "homepage": "https://www.new-techonline.com",
+    "method": "attempt1",
+    "name": "New-Tech OnLine",
+    "status": "found",
+    "title": "New-Tech OnLine",
+    "url": "https://www.new-techonline.com/feed/",
+    "v": 2,
+    "verified": true
+  },
   "new.huji.ac.il": {
     "checked_at": "2026-10-04T09:27:23+00:00",
     "entries": 10,
@@ -3565,6 +3758,18 @@
     "status": "not_found",
     "v": 2
   },
+  "ngo-monitor.org": {
+    "checked_at": "2026-12-01T20:57:28+00:00",
+    "entries": 10,
+    "homepage": "https://ngo-monitor.org",
+    "method": "attempt1",
+    "name": "NGO Monitor",
+    "status": "found",
+    "title": "ngomonitor",
+    "url": "https://ngo-monitor.org/feed/",
+    "v": 2,
+    "verified": true
+  },
   "nhn.co.il": {
     "checked_at": "2026-10-04T09:27:49+00:00",
     "entries": 55,
@@ -3675,12 +3880,31 @@
     "status": "not_found",
     "v": 2
   },
+  "oref.org.il": {
+    "checked_at": "2026-12-01T20:57:22+00:00",
+    "homepage": "https://www.oref.org.il",
+    "name": "פיקוד העורף",
+    "status": "not_found",
+    "v": 2
+  },
   "ornews.co.il": {
     "checked_at": "2026-10-04T09:23:20+00:00",
     "homepage": "https://www.ornews.co.il",
     "name": "ornews.co.il",
     "status": "not_found",
     "v": 2
+  },
+  "oscars.org": {
+    "checked_at": "2026-12-01T20:57:41+00:00",
+    "entries": 1,
+    "homepage": "https://www.oscars.org",
+    "method": "attempt1",
+    "name": "Academy of Motion Picture Arts and Sciences",
+    "status": "found",
+    "title": "Oscars.org | Academy of Motion Picture Arts and Sciences - Official site of the Academy with history and general information on the Academy Awards, as well as photographs, events and screenings, and press releases.",
+    "url": "https://www.oscars.org/rss.xml",
+    "v": 2,
+    "verified": true
   },
   "out.tv": {
     "checked_at": "2026-11-01T10:31:07+00:00",
@@ -4175,6 +4399,13 @@
     "url": "https://www.shvoong.co.il/feed/",
     "v": 2,
     "verified": true
+  },
+  "sivanrahavmeir.com": {
+    "checked_at": "2026-12-01T20:58:16+00:00",
+    "homepage": "https://sivanrahavmeir.com",
+    "name": "סיון רהב-מאיר",
+    "status": "not_found",
+    "v": 2
   },
   "sortiraparis.com": {
     "checked_at": "2026-10-04T09:24:44+00:00",
@@ -4853,6 +5084,13 @@
     "status": "not_found",
     "v": 2
   },
+  "ub.edu": {
+    "checked_at": "2026-12-01T20:57:51+00:00",
+    "homepage": "https://www.ub.edu",
+    "name": "UB - Universitat de Barcelona",
+    "status": "not_found",
+    "v": 2
+  },
   "uco.es": {
     "checked_at": "2026-11-01T10:30:48+00:00",
     "homepage": "https://www.uco.es",
@@ -5119,6 +5357,13 @@
     "url": "https://yaffaps.com/rss",
     "v": 2,
     "verified": true
+  },
+  "yehudili.co.il": {
+    "checked_at": "2026-12-01T20:57:47+00:00",
+    "homepage": "https://yehudili.co.il",
+    "name": "מקומונט לוד",
+    "status": "not_found",
+    "v": 2
   },
   "yeshuvnik.net": {
     "checked_at": "2026-10-04T09:26:04+00:00",
